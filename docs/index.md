@@ -15,7 +15,7 @@ I recently completed my Bachelor of Science in Electrical and Electronic Enginee
 <h3 style= "text-align: center"> <b> Career Objective
  </b>  </h3>
 
-I aspire to achieve impactful research outcomes through unwavering dedication. I seek hands-on experience in EEE design, assembly, and service to solidify my understanding of practical applications and bridge the gap between theory and real-world implementation.
+I would like to earn a Ph.D. in Electrical Engineering and pursue a career in academia and research where I can design, fabricate, and characterize compact nanophotonic and optoelectronic devices for molecular sensing and biomedical diagnostics. Building on my background in electromagnetic modeling and signal processing, I aim to bridge numerical simulation with experimental device physics to solve practical sensing challenges.
 
 
 <h3 style= "text-align: center"> <b>Area of Research Interest

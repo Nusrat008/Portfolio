@@ -25,7 +25,7 @@ Confinement Loss
 </figure>
 
 
-📚 **Prism-Coupled SPR Biosensor for Nipah Virus Detection Using MoSe2/TiO2**
+📚 **Prism-Coupled SPR Biosensor for Nipah Virus Detection Using MoSe2/TiO2 (ongoing)**
 
 
 **Design:** Layered configuration with an N-BK7 glass prism, Ag film, TiO2 layer, MoSe2 active layer, and sensing medium.
